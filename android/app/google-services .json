@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "281221346124",
+    "project_id": "swiftarc-922b4",
+    "storage_bucket": "swiftarc-922b4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:281221346124:android:a82f7605a0b497871255e9",
+        "android_client_info": {
+          "package_name": "com.example.swift_arc"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "281221346124-4bougu48putlm0bkl814f6k3gq4onmml.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0CSVu74H1k1eL6MACE6PcrZGP9H0pJsE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "281221346124-4bougu48putlm0bkl814f6k3gq4onmml.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
